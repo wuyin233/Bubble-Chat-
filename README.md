@@ -14,9 +14,11 @@
 
 ## 📥 下载安装
 
+> ⬇️ **推荐：到右侧 Releases(版本发布)区下载**，点和你平时下载别人软件一样——进入 [Releases 页面](https://github.com/wuyin233/Bubble-Chat-/releases/latest)，在最下方的 **Assets** 里点 `bubble-chat-proto.apk` 即可。
+
 | 文件 | 说明 |
 |------|------|
-| [bubble-chat-proto.apk](bubble-chat-proto.apk) | 安卓安装包（Android 8.0 / API 26 及以上），点此下载到手机安装即可 |
+| [bubble-chat-proto.apk](https://github.com/wuyin233/Bubble-Chat-/releases/download/v1.0.0/bubble-chat-proto.apk) | 安卓安装包（Android 8.0 / API 26 及以上），点此直接下载 |
 
 > 安装时系统可能提示"未知来源应用"，这是正常现象——App 未上架应用商店，需要手动允许一次安装权限。
 
