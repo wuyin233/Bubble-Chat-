@@ -7,7 +7,7 @@
 <p align="center">
   <b>🫧 泡泡物理</b> &nbsp;·&nbsp; <b>📱 陀螺仪倾斜</b> &nbsp;·&nbsp; <b>🔗 配对码 / 扫码 / 大厅</b> &nbsp;·&nbsp; <b>🆓 无需电脑、装上即用</b>
 </p>
-
+111
 ---
 
 ## 📥 下载安装
