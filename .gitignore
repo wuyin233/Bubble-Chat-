@@ -1,0 +1,27 @@
+# 本机路径 / IDE
+**/local.properties
+*.iml
+.idea/
+.vscode/
+.DS_Store
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+coverage/
+
+# Android 构建产物
+.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# 日志与临时文件
+*.log
+*.swp
